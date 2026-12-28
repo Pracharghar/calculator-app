@@ -28,4 +28,10 @@
     <string name="label_result">Result</string>
     <string name="key_ac">AC</string>
     <string name="key_c">C</string>
+    <string name="splash_created_by">Created by</string>
+    <string name="splash_creator_name">Amit Chaudhary</string>
+    <string name="splash_made_in_india">Proudly Made in India</string>
+    <string name="splash_new_version">v2.0 • New Version</string>
+    <string name="splash_tagline">Simple • Fast • Precise</string>
+    <string name="cd_creator_portrait">Portrait of creator Amit Chaudhary</string>
 </resources>
