@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_copy_result">Tap to copy result</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_clear">All clear</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_toggle_sign">Toggle positive or negative</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_decimal">Decimal point</string>
+    <string name="cd_close_history">Close history</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="history_title">History</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your recent results will appear here for quick reuse.</string>
+    <string name="history_tap_hint">Tap any item to reuse</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="error_divide_by_zero">Can’t divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_overflow">Number too large</string>
+    <string name="label_expression">Expression</string>
+    <string name="label_result">Result</string>
+    <string name="key_ac">AC</string>
+    <string name="key_c">C</string>
+</resources>

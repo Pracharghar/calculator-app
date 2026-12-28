@@ -1,0 +1,43 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette — Warm Alabaster & Signal Terracotta
+val LightCanvas = Color(0xFFF3F1EC)
+val LightCanvasBottom = Color(0xFFEBE8E0)
+val LightSurfaceElevated = Color(0xFFFFFFFF)
+val LightKeyDigit = Color(0xFFFFFFFF)
+val LightKeyDigitPressed = Color(0xFFEDEAE3)
+val LightKeyUtility = Color(0xFFE2DFD6)
+val LightKeyUtilityText = Color(0xFF2B2D33)
+val LightKeyOperator = Color(0xFFF5E6DD)
+val LightKeyOperatorActive = Color(0xFFE85D2A)
+val LightKeyOperatorText = Color(0xFFC44618)
+val LightAccent = Color(0xFFE85D2A)
+val LightAccentDark = Color(0xFFC9481A)
+val LightInk = Color(0xFF1A1B1F)
+val LightInkMuted = Color(0xFF6B6E75)
+val LightOutline = Color(0xFFDCD8CE)
+val LightError = Color(0xFFBA1A1A)
+val LightErrorContainer = Color(0xFFFFDAD6)
+val LightOnErrorContainer = Color(0xFF410002)
+
+// Dark palette — Matte Graphite & Signal Orange
+val DarkCanvas = Color(0xFF111317)
+val DarkCanvasBottom = Color(0xFF0C0E11)
+val DarkSurfaceElevated = Color(0xFF1B1E24)
+val DarkKeyDigit = Color(0xFF1F2229)
+val DarkKeyDigitPressed = Color(0xFF2B2F39)
+val DarkKeyUtility = Color(0xFF2B2F39)
+val DarkKeyUtilityText = Color(0xFFE5E4DF)
+val DarkKeyOperator = Color(0xFF332620)
+val DarkKeyOperatorActive = Color(0xFFFF7A45)
+val DarkKeyOperatorText = Color(0xFFFF966B)
+val DarkAccent = Color(0xFFFF6B35)
+val DarkAccentDark = Color(0xFFE55320)
+val DarkInk = Color(0xFFF4F3EE)
+val DarkInkMuted = Color(0xFF8E929B)
+val DarkOutline = Color(0xFF2E323C)
+val DarkError = Color(0xFFFFB4AB)
+val DarkErrorContainer = Color(0xFF6E1A16)
+val DarkOnErrorContainer = Color(0xFFFFDAD6)

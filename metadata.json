@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A clean, fast, and precise everyday calculator with live expression preview, session history, and tactile keypad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
